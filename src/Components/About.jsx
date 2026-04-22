@@ -24,19 +24,25 @@ const imageAltText = "purple and blue abstract background";
  * Sort description that expands on your title on the Home component.
  */
 const description =
-  "I'm a UI/UX student studying at Barnett Technical University. I enjoy creating unique and simplistic user interfaces in creative ways.";
+  "I'm a Computer Science student at the University of Lagos (UNILAG) with a passion for software engineering, artificial intelligence, and making complex concepts accessible. Alongside my rigorous coursework, I serve as a Follow up Coach for Ajaks Tutorials, guiding students through their JAMB preparation. As an aspiring AI/ML Engineer, Full-Stack Developer, and Data Scientist, I am actively building a versatile technical foundation.";
 
 /**
  * List of some of skills or technologies you work on, are learning,
  * passionate about, or enjoy,
  */
 const skillsList = [
-  "Web design",
-  "User experience",
-  "Inclusive design",
-  "Focus group testing",
-  "Mobile user interfaces",
-  "Graphic design",
+  "HTML",
+  "CSS",
+  "JavaScript",
+  "React",
+  "Python",
+  "SQL",
+  "Power BI",
+  "Web Development",
+  "AI/ML",
+  "Data Science",
+  "DevOps",
+  "Low/No-Code Platforms",
 ];
 
 /**
@@ -45,7 +51,7 @@ const skillsList = [
  * about you on a professional level.
  */
 const detailOrQuote =
-  "I am passionate about solving problems in new creative ways to drive innovation. By leveraging my UI/UX experience I continually look for new and better ways to make tech accessible by all.";
+  "I am passionate about solving problems in new creative ways to drive innovation. By leveraging my technical experience, I continually look for new and better ways to make tech accessible by all. Beyond the IDE and textbooks, I bring diverse skills and experiences to the table, including leadership as Class Representative and coaching students.";
 
 const About = () => {
   return (
@@ -53,11 +59,15 @@ const About = () => {
       <img className="background" src={image} alt={imageAltText} />
       <div
         style={{
-          backgroundColor: "white",
+          backgroundColor: "rgba(10, 20, 40, 0.7)",
+          color: "#3dd9e8",
           width: "50%",
           padding: "4rem",
           margin: "3rem auto",
           textAlign: "center",
+          border: "1px solid #3dd9e8",
+          boxShadow: "0 0 20px rgba(61, 217, 232, 0.2)",
+          animation: "slideInFromLeft 0.8s ease-out forwards"
         }}
       >
         <h2>About Myself</h2>

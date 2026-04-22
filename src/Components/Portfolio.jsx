@@ -31,40 +31,46 @@ const imageAltText = "desktop with books and laptop";
  */
 const projectList = [
   {
-    title: "10 Things To Know About Azure Static Web Apps 🎉",
+    title: "JAMB Tutorials Follow Up Coaching",
     description:
-      "Collaboration to create a beginner friendly article to help explain Azure Static Web Apps and tooling to get started.",
-    url: "https://dev.to/azure/10-things-to-know-about-azure-static-web-apps-3n4i",
+      "Served as a Follow Up Coach, increasing student pass rate by 35% over three months through personalized guidance and support.",
+    url: "#",
   },
   {
-    title: "Web Development for Beginners",
+    title: "Coding Projects with HTML, CSS, and React",
     description:
-      "Contributed sketch note imagery to accompany each lesson. These help provide visual representation of what is being taught.",
-    url: "https://github.com/microsoft/web-dev-for-beginners",
+      "Completed ten coding projects using HTML, CSS, and React in under six months, showcasing rapid learning and execution.",
+    url: "#",
   },
   {
-    title: "My Resume Site",
+    title: "Hackathon Participations",
     description:
-      "Created from Microsoft's resume workshop and deployed to GitHub pages. Includes my experience and design abilities.",
-    url: "https://github.com/microsoft/workshop-library/tree/main/full/build-resume-website",
+      "Participated in five hackathons, winning two major awards for web development solutions as an MLH Hacker and Hack Club member.",
+    url: "#",
   },
   {
-    title: "GitHub Codespaces and github.dev",
+    title: "Class Representative Leadership",
     description:
-      "Video interview to explain when to use GitHub.dev versus GitHub Codespaces, and how best to use each tool.",
-    url: "https://www.youtube.com/watch?v=c3hHhRME_XI",
+      "Led a team of 150 students as class representative for the Elite Nexus at UNILAG, balancing leadership with collaboration.",
+    url: "#",
   },
 ];
 
 const Portfolio = () => {
   return (
     <section className="padding" id="portfolio">
-      <h2 style={{ textAlign: "center" }}>Portfolio</h2>
-      <div style={{ display: "flex", flexDirection: "row", paddingTop: "3rem" }}>
+      <h2 style={{ textAlign: "center", animation: "slideInFromLeft 0.8s ease-out forwards" }}>Portfolio</h2>
+      <div style={{ display: "flex", flexDirection: "row", paddingTop: "3rem", animation: "slideInFromRight 0.8s ease-out forwards" }}>
         <div style={{ maxWidth: "40%", alignSelf: "center" }}>
           <img
             src={image}
-            style={{ height: "90%", width: "100%", objectFit: "cover" }}
+            style={{ 
+              height: "90%", 
+              width: "100%", 
+              objectFit: "cover",
+              borderRadius: "10px",
+              boxShadow: "0 0 20px rgba(61, 217, 232, 0.3)"
+            }}
             alt={imageAltText}
           />
         </div>
